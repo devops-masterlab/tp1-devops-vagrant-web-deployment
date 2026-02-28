@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Page Cool VM</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 0.2em;
+        }
+        p {
+            font-size: 1.5em;
+            max-width: 600px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #ffeb3b;
+        }
+        .button {
+            margin-top: 2em;
+            padding: 0.8em 2em;
+            background-color: #ff4081;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 1.2em;
+            transition: 0.3s;
+        }
+        .button:hover {
+            background-color: #e91e63;
+        }
+    </style>
+</head>
+<body>
+<h1>Bienvenue, <span th:text="${name}">Ahmadou Macka</span> !</h1>
+<p class="highlight">Cette page est super cool 😎 et elle fonctionne sur ma VM !</p>
+<p>Je partage cette petite démo sur <strong>LinkedIn</strong> premier TP en devops.</p>
+<a href="https://www.linkedin.com" class="button" target="_blank">Voir LinkedIn</a>
+</body>
+</html>
